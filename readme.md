@@ -1,1 +1,2 @@
-这是my first git file
+hello world
+csq bula bula
